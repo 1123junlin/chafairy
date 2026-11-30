@@ -18,12 +18,12 @@
 <meta property="og:locale" content="zh_TW">
 <meta property="og:site_name" content="茶茶 劉芷廷">
 <meta property="og:url" content="https://chafairy.tw/articles/">
-<meta property="og:image" content="https://chafairy.tw/images/og.jpg?v=6">
+<meta property="og:image" content="https://chafairy.tw/articles/white-coat-thanksgiving-reflection/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://chafairy.tw/images/og.jpg?v=6">
+<meta name="twitter:image" content="https://chafairy.tw/articles/white-coat-thanksgiving-reflection/og.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧚</text></svg>">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"CollectionPage","name":"文章｜茶茶 劉芷廷","url":"https://chafairy.tw/articles/","hasPart":[{"@type":"Article","headline":"斜槓不是一個人包辦所有事：白袍人生學院感謝祭心得","url":"https://chafairy.tw/articles/white-coat-thanksgiving-reflection/","datePublished":"2026-12-01"}]}
+{"@context":"https://schema.org","@type":"CollectionPage","name":"文章｜茶茶 劉芷廷","url":"https://chafairy.tw/articles/","hasPart":[{"@type":"Article","image":"https://chafairy.tw/articles/white-coat-thanksgiving-reflection/thumb.jpg","headline":"斜槓不是一個人包辦所有事：白袍人生學院感謝祭心得","url":"https://chafairy.tw/articles/white-coat-thanksgiving-reflection/","datePublished":"2026-12-01"}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,6 +74,13 @@ ol.steps li,ul li{margin-bottom:10px}
 .author b{display:block;color:var(--ink);font-size:1.05rem}
 .back{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
 .back a{font-size:.92rem}
+.card{display:grid;grid-template-columns:240px 1fr;gap:22px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s;margin-top:24px}
+.card:hover{border-color:var(--tea);transform:translateY(-2px)}
+.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.card h2{font-size:1.2rem;margin:4px 0 6px;line-height:1.5}
+.card .meta{margin:0 0 6px;color:var(--muted);font-size:.88rem}
+.card .sum{margin:0;color:var(--muted);font-size:.95rem}
+@media (max-width:620px){.card{grid-template-columns:1fr}}
 footer{border-top:1px solid var(--line);padding:30px 20px 40px;font-size:.8rem;color:var(--muted);text-align:center}
 @media (max-width:520px){.author{flex-direction:column;text-align:center}th,td{padding:10px}}
 </style>
@@ -85,12 +92,15 @@ footer{border-top:1px solid var(--line);padding:30px 20px 40px;font-size:.8rem;c
   <nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a> / 文章</nav>
   <h1>文章</h1>
   <p class="byline">茶茶的心得與觀點分享。</p>
-  <article class="toc">
-    <div class="tags"><span>心得</span><span>白袍人生學院</span></div>
-    <h2 style="margin:0 0 8px;font-size:1.25rem"><a href="/articles/white-coat-thanksgiving-reflection/" style="color:var(--ink);text-decoration:none">斜槓不是一個人包辦所有事：參加白袍人生學院感謝祭，我看見「互相成就」的力量</a></h2>
-    <p style="margin:0 0 6px;color:var(--muted);font-size:.92rem"><time datetime="2026-12-01">2026 年 12 月 1 日</time></p>
-    <p style="margin:0;color:var(--muted)">一群持續學習的醫師、一場資源交換的夢想拍賣會，讓我重新理解「斜槓」與「互相成就」。</p>
-  </article>
+  <a class="card" href="/articles/white-coat-thanksgiving-reflection/">
+    <img src="/articles/white-coat-thanksgiving-reflection/thumb.jpg" alt="茶茶與阿金在白袍人生學院歲末感謝祭合影" width="640" height="480" loading="eager">
+    <div class="card-body">
+      <div class="tags"><span>心得</span><span>白袍人生學院</span></div>
+      <h2>斜槓不是一個人包辦所有事：參加白袍人生學院感謝祭，我看見「互相成就」的力量</h2>
+      <p class="meta"><time datetime="2026-12-01">2026 年 12 月 1 日</time></p>
+      <p class="sum">一群持續學習的醫師、一場資源交換的夢想拍賣會，讓我重新理解「斜槓」與「互相成就」。</p>
+    </div>
+  </a>
   <div class="back"><a href="/">← 回到首頁</a></div>
 </main>
 <footer><p>© 2026 茶茶 劉芷廷</p></footer>
