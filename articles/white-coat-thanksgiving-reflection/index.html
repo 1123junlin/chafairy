@@ -91,6 +91,11 @@ ol.steps li,ul li{margin-bottom:10px}
 .author b{display:block;color:var(--ink);font-size:1.05rem}
 .back{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
 .back a{font-size:.92rem}
+.cite-box{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.cite-box p{margin:0;font-size:.9rem;color:var(--muted);word-break:break-all;flex:1}
+.cite-btn{flex:none;border:1px solid var(--line);background:var(--tea-soft);color:var(--magpie);font-weight:700;font-size:.85rem;border-radius:999px;padding:6px 16px;cursor:pointer;font-family:inherit}
+.cite-btn:hover{border-color:var(--tea)}
+@media (max-width:520px){.cite-box{flex-direction:column}}
 footer{border-top:1px solid var(--line);padding:30px 20px 40px;font-size:.8rem;color:var(--muted);text-align:center}
 @media (max-width:520px){.author{flex-direction:column;text-align:center}th,td{padding:10px}}
 .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:.95rem}
@@ -241,6 +246,12 @@ header{position:sticky}
       <li>Adam Grant，《給予》（<i>Give and Take</i>），皇冠文化出版。文中中文引句為作者依英文原文意譯。</li>
     </ol>
 
+    <h2 id="cite">引用本文</h2>
+    <div class="cite-box">
+      <p id="cite-text">劉芷廷（2026）。〈斜槓不是一個人包辦所有事：參加白袍人生學院感謝祭，我看見「互相成就」的力量〉。茶茶 劉芷廷。https://chafairy.tw/articles/white-coat-thanksgiving-reflection/</p>
+      <button type="button" class="cite-btn" data-target="cite-text">複製</button>
+    </div>
+
     <aside class="author" aria-label="關於作者">
       <img src="/images/profile.jpg" alt="茶茶 劉芷廷" width="84" height="84" loading="lazy">
       <p><b>茶茶 劉芷廷</b>提供顧問式諮詢服務，協助電信新辦、攜碼、續約，也是富邦人壽行銷專員。會計出身的斜槓工作者，相信每個人都不只有一種樣子。<a href="/">認識茶茶 →</a></p>
@@ -262,6 +273,13 @@ header{position:sticky}
 (function(){var b=document.querySelector('.menu-btn');if(!b)return;var h=document.querySelector('header');
 b.addEventListener('click',function(){var o=h.classList.toggle('nav-open');b.setAttribute('aria-expanded',o)});
 document.querySelectorAll('.nav ul.menu a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('nav-open');b.setAttribute('aria-expanded','false')})});})();
+</script>
+<script>
+document.querySelectorAll('.cite-btn').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.target).innerText;
+function ok(){b.textContent='已複製';setTimeout(function(){b.textContent='複製'},1800)}
+if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok,fb)}else{fb()}
+function fb(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.target));var sel=getSelection();sel.removeAllRanges();sel.addRange(r);try{document.execCommand('copy');ok()}catch(e){}}
+})});
 </script>
 </body>
 </html>
